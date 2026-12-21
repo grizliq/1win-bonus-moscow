@@ -287,3 +287,10 @@ dialog::backdrop {background:#080713bf;backdrop-filter:blur(8px)}
  .pack-foot {align-items:start;flex-direction:column}
  .reading .pack-heading p {font-size:.93rem}
 }
+.pack-result strong[data-spin] {font-size:clamp(1.05rem,3vw,1.7rem)}
+.coupon-info a {text-decoration:underline;text-underline-offset:3px}
+@media (max-width:440px) {
+  .pack-result {grid-template-columns:1fr;gap:14px}
+  .pack-result div+div {border-left:0;border-top:1px solid var(--line);padding-top:12px}
+  .pack-steps b {font-size:clamp(.88rem,4vw,1.1rem)}
+}
